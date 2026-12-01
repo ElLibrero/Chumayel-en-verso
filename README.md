@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652820.svg)](https://doi.org/10.5281/zenodo.24652820)
 
-<p align="center"><img src="img/portada.png" alt="Portada del libro" width="520"></p>
+<p align="center"><img src="portada.png" alt="Portada del libro" width="520"></p>
 
 > Un gran señor les pide a los batabes-caciques (jefes de pueblo):
 > «Traigan el sol, hijo mío, tendido en mi plato, con una lanza clavada en medio de su corazón, y sentado sobre el sol un jaguar verde que se bebe su sangre».
@@ -17,18 +17,18 @@ El *Chilam Balam de Chumayel* es un cuaderno que los mayas de Yucatán escribier
 
 Este libro lo trae **completo, en maya y en español, verso por verso**: a la izquierda el número de verso, en medio el maya del manuscrito y a la derecha la traducción. Después de cada parte, un recuadro «Ixkik' explica» cuenta lo que hace falta saber para entender. Está pensado para estudiantes de bachillerato, maestros y cualquier persona que llega por primera vez.
 
-<p align="center"><img src="img/muestra.jpg" alt="Una página del libro: número de verso, maya, español y recuadro de Ixkik'" width="520"><br><i>Así se ve por dentro: número de verso, maya, español y el recuadro de Ixkik'.</i></p>
+<p align="center"><img src="muestra.jpg" alt="Una página del libro: número de verso, maya, español y recuadro de Ixkik'" width="520"><br><i>Así se ve por dentro: número de verso, maya, español y el recuadro de Ixkik'.</i></p>
 
 ## Qué hay aquí
 
-| Carpeta | Archivo | Para qué sirve |
-|---|---|---|
-| `libro/` | [Chumayel_en_verso_v1.1.pdf](libro/Chumayel_en_verso_v1.1.pdf) | Leer en pantalla (191 páginas, índices con enlaces) |
-| `libro/` | [Chumayel_en_verso_v1.1_blanco_y_negro.pdf](libro/Chumayel_en_verso_v1.1_blanco_y_negro.pdf) | Fotocopiar barato |
-| `libro/` | [Chumayel_en_verso_v1.1_imprenta.pdf](libro/Chumayel_en_verso_v1.1_imprenta.pdf) | Imprimir con buena calidad |
-| `libro/` | [Chumayel_en_verso_v1.1.docx](libro/Chumayel_en_verso_v1.1.docx) | Editar, corregir, hacer su propia edición |
-| `maestros/` | [Cuadernillo_para_el_maestro.pdf](maestros/Cuadernillo_para_el_maestro.pdf) | Guía para el salón: diez pasajes, tres preguntas por pasaje, cómo evaluar |
-| `maestros/` | [Cuadernillo_para_el_maestro.docx](maestros/Cuadernillo_para_el_maestro.docx) | La misma guía, para adaptarla |
+| Archivo | Para qué sirve |
+|---|---|
+| [Chumayel_en_verso_v1.1.pdf](Chumayel_en_verso_v1.1.pdf) | Leer en pantalla (191 páginas, índices con enlaces) |
+| [Chumayel_en_verso_v1.1_blanco_y_negro.pdf](Chumayel_en_verso_v1.1_blanco_y_negro.pdf) | Fotocopiar barato |
+| [Chumayel_en_verso_v1.1_imprenta.pdf](Chumayel_en_verso_v1.1_imprenta.pdf) | Imprimir con buena calidad |
+| [Chumayel_en_verso_v1.1.docx](Chumayel_en_verso_v1.1.docx) | Editar, corregir, hacer su propia edición |
+| [Cuadernillo_para_el_maestro.pdf](Cuadernillo_para_el_maestro.pdf) | Guía para el salón: diez pasajes, tres preguntas por pasaje, cómo evaluar |
+| [Cuadernillo_para_el_maestro.docx](Cuadernillo_para_el_maestro.docx) | La misma guía, para adaptarla |
 
 ## Para el maestro, en corto
 
