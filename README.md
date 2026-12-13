@@ -1,6 +1,6 @@
 # El libro de Chilam Balam de Chumayel, en maya y en español
 
-**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.1 · Dominio público (CC0)
+**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.2 · Dominio público (CC0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652820.svg)](https://doi.org/10.5281/zenodo.24652820)
 
@@ -19,14 +19,17 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 <p align="center"><img src="muestra.jpg" alt="Una página del libro: número de verso, maya, español y recuadro de Ixkik'" width="520"><br><i>Así se ve por dentro: número de verso, maya, español y el recuadro de Ixkik'.</i></p>
 
+**Propósito.** Establecer una lectura canónica por verso: cada verso lleva una sola lectura del maya y una sola del español, la mejor sustentada tras cotejar a Roys, Edmonson y Luxton, con el número de verso de Edmonson, para que cualquiera pueda citar el Chumayel con una lectura fija. Donde la lectura es dudosa, el libro lo marca.
+
 ## Qué hay aquí
 
 | Archivo | Para qué sirve |
 |---|---|
-| [Chumayel_en_verso_v1.1.pdf](Chumayel_en_verso_v1.1.pdf) | Leer en pantalla (191 páginas, índices con enlaces) |
-| [Chumayel_en_verso_v1.1_blanco_y_negro.pdf](Chumayel_en_verso_v1.1_blanco_y_negro.pdf) | Fotocopiar barato |
-| [Chumayel_en_verso_v1.1_imprenta.pdf](Chumayel_en_verso_v1.1_imprenta.pdf) | Imprimir con buena calidad |
-| [Chumayel_en_verso_v1.1.docx](Chumayel_en_verso_v1.1.docx) | Editar, corregir, hacer su propia edición |
+| [Chumayel_en_verso_v1.2.pdf](Chumayel_en_verso_v1.2.pdf) | Leer en pantalla (192 páginas, índices con enlaces) |
+| [Chumayel_en_verso_v1.2_blanco_y_negro.pdf](Chumayel_en_verso_v1.2_blanco_y_negro.pdf) | Fotocopiar barato |
+| [Chumayel_en_verso_v1.2_imprenta.pdf](Chumayel_en_verso_v1.2_imprenta.pdf) | Imprimir con buena calidad |
+| [Chumayel_en_verso_v1.2.docx](Chumayel_en_verso_v1.2.docx) | Editar, corregir, hacer su propia edición |
+| [Cambios_v1.2_lista_de_versos.md](Cambios_v1.2_lista_de_versos.md) | Los 67 versos que cambiaron de la 1.1 a la 1.2, uno por uno |
 | [Cuadernillo_para_el_maestro.pdf](Cuadernillo_para_el_maestro.pdf) | Guía para el salón: diez pasajes, tres preguntas por pasaje, cómo evaluar |
 | [Cuadernillo_para_el_maestro.docx](Cuadernillo_para_el_maestro.docx) | La misma guía, para adaptarla |
 
@@ -39,9 +42,9 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 ## Cómo citarlo
 
-Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.1). Zenodo. https://doi.org/10.5281/zenodo.24703188
+Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.2). Zenodo. https://doi.org/10.5281/zenodo.24652820
 
-El DOI [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva.
+El DOI [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva registrada en Zenodo. Por ahora Zenodo conserva la versión 1.1; la 1.2 (67 versos corregidos) está aquí, en GitHub.
 
 ## Correcciones y sugerencias
 
@@ -55,4 +58,4 @@ El trabajo se hizo con ayuda de un asistente de inteligencia artificial (Claude,
 
 ---
 
-**English.** A complete translation of the *Book of Chilam Balam of Chumayel* from Colonial Yucatec Maya into Spanish, verse by verse, with the Maya text alongside, explanatory boxes for high-school readers and a teacher's guide. Public domain (CC0). Cite: https://doi.org/10.5281/zenodo.24703188
+**English.** A complete translation of the *Book of Chilam Balam of Chumayel* from Colonial Yucatec Maya into Spanish, verse by verse, with the Maya text alongside, explanatory boxes for high-school readers and a teacher's guide. Public domain (CC0). **Purpose:** to establish a canonical reading for each verse: one reading of the Maya and one of the Spanish, the best supported after comparing Roys, Edmonson and Luxton, keyed to Edmonson's verse numbers so the Chumayel can be cited with a fixed reading. Doubtful readings are marked. Cite: https://doi.org/10.5281/zenodo.24652820

@@ -1,0 +1,71 @@
+# Cambios de la versión 1.2 (67 versos)
+
+| Verso | Maya | v1.1 | v1.2 |
+|---|---|---|---|
+| 438 | *ti yokzah ich ah tepal* | cuando entre el gobernante, | cuando el gobernante se apiade, |
+| 518 | *a uilic ex mute* | Verán ustedes la noticia: | Verán ustedes el ave, |
+| 519 | *u tippil* | el alzarse en lo alto | puesto en lo alto |
+| 520 | *y uaom che* | del árbol erguido. | junto con el árbol erguido. |
+| 554 | *ca kin uinicil* | de los hombres de dos días. | de los hombres de otro tiempo. |
+| 557 | *numtetah u kexa* | Grande será el trueque | Grande será el relevo |
+| 604 | *ca ca kin yahaulilob* | los señores de dos días. | los señores de otro tiempo. |
+| 607 | *ca ca kin uinicil u thannob* | «Hombres de dos días», así los llaman; | «Hombres de otro tiempo», así los llaman; |
+| 608 | *ca ca kin u xecob* | de dos días son sus sillas, | de otro tiempo son sus sillas, |
+| 661 | *licil ca ca kin uinicil* | Como somos hombres de dos días, | Como somos hombres de otro tiempo, |
+| 1194 | *chen u bel Ah Mex Cuc* | era solo el que servía a Ah Mex Cuc. | era solo el cargo de Ah Mex Cuc. |
+| 1225 | *u tunil uiil* | la piedra del hambre, | la piedra de la luna, |
+| 1665 | *u chun toc lukzah* | el principio del robo; | el principio del despojo; |
+| 1870 | *a uilic ex mut* | ustedes verán la señal. | ustedes verán el ave. |
+| 1916 | *u tza cizin* | de el pleito con el Diablo, | del pleito con el Diablo, |
+| 1961 | *ah ca kin ɔamoob* | los de dos días en el trono, | los de otro tiempo en el trono, |
+| 1962 | *ah ca kin popoob* | los de dos días en la estera, | los de otro tiempo en la estera, |
+| 2076 | *u meyah tulacal* | se hizo el trabajo de todo. | cuando se hizo todo el trabajo. |
+| 2217 | *cu hiɔibte katune* | «Se avergüenza el katún, | «Se acaba el katún, |
+| 2520 | *u tzintzin loc katun* | el katún del resonar de la música; | el cojear del katún; |
+| 2559 | *u hiɔibte katun* | la vergüenza del katún, | el final del katún, |
+| 2635 | *ah ca kin ɔam* | el del trono de dos días, | el del trono de otro tiempo, |
+| 2636 | *ah ca kin pop* | el de la estera de dos días. | el de la estera de otro tiempo. |
+| 2869 | *lay u chun ca kin xec* | Este es el principio del asiento de dos días, | Este es el principio del asiento de otro tiempo, |
+| 2870 | *ca kin ahaulil* | del señorío de dos días; | del señorío de otro tiempo; |
+| 3118 | *ix kan oyal mut* | el pájaro amarillo de la espera. | el ave amarilla de la espera. |
+| 3175 | *ca kin ɔam* | «Trono de dos días, | «Trono de otro tiempo, |
+| 3194 | *culic Bolon ti Ku* | Se sienta el Nueve Sagrados, | Se sientan los Nueve Sagrados, |
+| 3225 | *caal* | Dos días | Otro tiempo |
+| 3413 | *halili yan tu ni* | solo hay en la punta | solo en la punta |
+| 3425 | *ah ca kin pop* | los de la estera de dos días, | los de la estera de otro tiempo, |
+| 3426 | *ah ca kin ɔam* | los del trono de dos días: | los del trono de otro tiempo: |
+| 3827 | *ah ca kin pop* | el de la estera de dos días, | el de la estera de otro tiempo, |
+| 3828 | *ah ca kin ɔam* | el del trono de dos días, | el del trono de otro tiempo, |
+| 3938 | *licil a payal chie* | con el que rezas». | con las que rezas». |
+| 3940 | *lic u katabal tie* | que se le pide | que se le piden |
+| 4093 | *lay hoyobe* | son las glándulas de olor | es el incensario |
+| 4752 | *ma chibil u cah kini* | el sol no está mordido. | el lugar del sol no es mordido. |
+| 4772 | *ma chibil u cahi* | no es que la muerdan. | su lugar no es mordido. |
+| 4773 | *caham ich* | Se pone en medio | Cubre la cara |
+| 4774 | *tal u cah u* | la luna | del lugar de la luna, |
+| 4776 | *tu tzel peten* | a un lado de la tierra. | está a un lado de la tierra. |
+| 4778 | *ma chibil u cahi* | no es que lo muerdan. | su lugar no es mordido. |
+| 4779 | *caham ich* | Se pone en medio | Cubre la cara |
+| 4780 | *tal u cah kin* | el sol | del lugar del sol |
+| 4781 | *yetel u* | y la luna | y de la luna |
+| 4785 | *licil u lah-* | cuando se igua- | cuando se |
+| 4786 | *-cethal* | lan. | igualan. |
+| 4788 | *ma chibil u cahi* | no es que los muerdan. | el lugar no es mordido. |
+| 4803 | *pan u caɔic u uinicil* | Se roba la gente unos a otros. | Se roban unos a otros. |
+| 4811 | *ti ix yulel* | Y entonces llegará | Y entonces llegarán |
+| 4913 | *u hiɔibte katun lae* | Esta es la vergüenza del katún: | Este es el final del katún: |
+| 5250 | *hulom mute* | llegará el ave del anuncio, | llegará el ave, |
+| 5265 | *San Francisco* | San Francisco. | San Francisco |
+| 5267 | *Santiago* | Santiago | en Santiago |
+| 5584 | *lay zihci u oclel mehen Dios lae* | nació la entrada del Hijo de Dios. | nació el Hijo único de Dios. |
+| 6370 | *oxlahun baak* | trece veces cuatrocientos. | trece velas. |
+| 6384 | *oxppel u lukuc yah chucil* | Tres veces se escapó de los que lo apresaban. | Tres meses después se fue el que lo apresó. |
+| 6395 | *oxppel u lukc ech hele lae* | «Tres veces te has escapado hoy; | Hoy hace tres meses que te fuiste; |
+| 6417 | *ti tun u cenic uba capitane* | Allí se hincará el capitán, | Allí se aderezó el capitán, |
+| 6418 | *bin ix hutuc tu uich luum* | caerá de cara contra la tierra | Todo será arrasado hasta la faz de la tierra |
+| 6422 | *lic tun u talel ox bak cheme* | entonces vendrán tres veces cuatrocientos barcos. | entonces vendrán los barcos de trece velas. |
+| 6423 | *bix tun u cenic uba* | ¿Cómo se hincará | Y entonces se aderezó |
+| 6424 | *Rey xani* | el rey también?» | también el rey. |
+| 6427 | *ci ix u than* | así dice. | así dijo su palabra |
+| 6428 | *ten* | «Yo, | a mí: |
+| 6429 | *bin cimicoon* | moriremos | «Moriremos |
