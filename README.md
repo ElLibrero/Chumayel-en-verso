@@ -1,6 +1,6 @@
 # El libro de Chilam Balam de Chumayel, en maya y en español
 
-**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.2 · Dominio público (CC0)
+**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.3 · Dominio público (CC0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652820.svg)](https://doi.org/10.5281/zenodo.24652820)
 
@@ -25,11 +25,11 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 | Archivo | Para qué sirve |
 |---|---|
-| [Chumayel_en_verso_v1.2.pdf](Chumayel_en_verso_v1.2.pdf) | Leer en pantalla (192 páginas, índices con enlaces) |
-| [Chumayel_en_verso_v1.2_blanco_y_negro.pdf](Chumayel_en_verso_v1.2_blanco_y_negro.pdf) | Fotocopiar barato |
-| [Chumayel_en_verso_v1.2_imprenta.pdf](Chumayel_en_verso_v1.2_imprenta.pdf) | Imprimir con buena calidad |
-| [Chumayel_en_verso_v1.2.docx](Chumayel_en_verso_v1.2.docx) | Editar, corregir, hacer su propia edición |
-| [Cambios_v1.2_lista_de_versos.md](Cambios_v1.2_lista_de_versos.md) | Los 67 versos que cambiaron de la 1.1 a la 1.2, uno por uno |
+| [Chumayel_en_verso_v1.3.pdf](Chumayel_en_verso_v1.3.pdf) | Leer en pantalla (192 páginas, índices con enlaces) |
+| [Chumayel_en_verso_v1.3_blanco_y_negro.pdf](Chumayel_en_verso_v1.3_blanco_y_negro.pdf) | Fotocopiar barato |
+| [Chumayel_en_verso_v1.3_imprenta.pdf](Chumayel_en_verso_v1.3_imprenta.pdf) | Imprimir con buena calidad |
+| [Chumayel_en_verso_v1.3.docx](Chumayel_en_verso_v1.3.docx) | Editar, corregir, hacer su propia edición |
+| [Cambios_v1.3_lista_de_versos.md](Cambios_v1.3_lista_de_versos.md) | Los 71 versos que cambiaron de la 1.1 a la 1.3, uno por uno |
 | [Cuadernillo_para_el_maestro.pdf](Cuadernillo_para_el_maestro.pdf) | Guía para el salón: diez pasajes, tres preguntas por pasaje, cómo evaluar |
 | [Cuadernillo_para_el_maestro.docx](Cuadernillo_para_el_maestro.docx) | La misma guía, para adaptarla |
 
@@ -42,9 +42,9 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 ## Cómo citarlo
 
-Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.2). Zenodo. https://doi.org/10.5281/zenodo.24652820
+Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.3). Zenodo. https://doi.org/10.5281/zenodo.24652820
 
-El DOI [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva registrada en Zenodo. Por ahora Zenodo conserva la versión 1.1; la 1.2 (67 versos corregidos) está aquí, en GitHub.
+El DOI [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva registrada en Zenodo. Por ahora Zenodo conserva la versión 1.1; la 1.3 (71 versos corregidos respecto de la 1.1) está aquí, en GitHub.
 
 ## Correcciones y sugerencias
 
