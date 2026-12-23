@@ -1,13 +1,13 @@
 # El libro de Chilam Balam de Chumayel, en maya y en español
 
-**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.4 · Dominio público (CC0)
+**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.5 · Dominio público (CC0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652820.svg)](https://doi.org/10.5281/zenodo.24652820)
 
 <p align="center"><img src="portada.png" alt="Portada del libro" width="520"></p>
 
 > Un gran señor les pide a los batabes-caciques (jefes de pueblo):
-> «Traigan el sol, hijo mío, tendido en mi plato, con una lanza clavada en medio de su corazón, y sentado sobre el sol un jaguar verde que se bebe su sangre».
+> «Trae el sol, hijo mío, tendido en mi plato, con una lanza clavada en medio de su corazón, y sentado sobre el sol un jaguar verde que se bebe su sangre».
 >
 > *El sol que se les pide / es un gran huevo frito.*
 >
@@ -25,11 +25,11 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 | Archivo | Para qué sirve |
 |---|---|
-| [Chumayel_en_verso_v1.4.pdf](Chumayel_en_verso_v1.4.pdf) | Leer en pantalla (192 páginas, índices con enlaces) |
-| [Chumayel_en_verso_v1.4_blanco_y_negro.pdf](Chumayel_en_verso_v1.4_blanco_y_negro.pdf) | Fotocopiar barato |
-| [Chumayel_en_verso_v1.4_imprenta.pdf](Chumayel_en_verso_v1.4_imprenta.pdf) | Imprimir con buena calidad |
-| [Chumayel_en_verso_v1.4.docx](Chumayel_en_verso_v1.4.docx) | Editar, corregir, hacer su propia edición |
-| [Cambios_v1.4_lista_de_versos.md](Cambios_v1.4_lista_de_versos.md) | Los 90 versos que cambiaron de la 1.1 a la 1.4, uno por uno |
+| [Chumayel_en_verso_v1.5.pdf](Chumayel_en_verso_v1.5.pdf) | Leer en pantalla (194 páginas, índices con enlaces) |
+| [Chumayel_en_verso_v1.5_blanco_y_negro.pdf](Chumayel_en_verso_v1.5_blanco_y_negro.pdf) | Fotocopiar barato |
+| [Chumayel_en_verso_v1.5_imprenta.pdf](Chumayel_en_verso_v1.5_imprenta.pdf) | Imprimir con buena calidad |
+| [Chumayel_en_verso_v1.5.docx](Chumayel_en_verso_v1.5.docx) | Editar, corregir, hacer su propia edición |
+| [Cambios_v1.5_lista_de_versos.md](Cambios_v1.5_lista_de_versos.md) | Los 98 versos que cambiaron de la 1.1 a la 1.5, uno por uno |
 | [Cuadernillo_para_el_maestro.pdf](Cuadernillo_para_el_maestro.pdf) | Guía para el salón: diez pasajes, tres preguntas por pasaje, cómo evaluar |
 | [Cuadernillo_para_el_maestro.docx](Cuadernillo_para_el_maestro.docx) | La misma guía, para adaptarla |
 
@@ -42,9 +42,9 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 ## Cómo citarlo
 
-Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.4). https://doi.org/10.5281/zenodo.24652820
+Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.5). https://doi.org/10.5281/zenodo.25549555
 
-El DOI general [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva de Zenodo. La 1.4 corrige 90 versos respecto de la 1.1 (diecinueve más que la 1.3, todos del capítulo de los acertijos de Zuyúa); la lista está en `Cambios_v1.4_lista_de_versos.md`. La 1.3 sigue en Zenodo con su propio DOI, [10.5281/zenodo.25469396](https://doi.org/10.5281/zenodo.25469396).
+El DOI general [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva de Zenodo. La 1.5 corrige 98 versos respecto de la 1.1 (la revisión final de los acertijos de Zuyúa y de la Profecía); la lista está en `Cambios_v1.5_lista_de_versos.md`. La 1.4 sigue en Zenodo con su propio DOI, [10.5281/zenodo.25546534](https://doi.org/10.5281/zenodo.25546534).
 
 ## Correcciones y sugerencias
 
