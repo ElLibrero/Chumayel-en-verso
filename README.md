@@ -42,7 +42,7 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 ## Cómo citarlo
 
-Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.6). https://doi.org/10.5281/zenodo.24652820
+Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.6). https://doi.org/10.5281/zenodo.25672716
 
 El DOI general [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva de Zenodo. La 1.6 añade 6 renglones del manuscrito (2290a-2290b y 3208a-3208d) y cambia 119 versos; la lista está en `Cambios_v1.6_lista_de_versos.md`. La 1.5 sigue en Zenodo con su propio DOI, [10.5281/zenodo.25549555](https://doi.org/10.5281/zenodo.25549555).
 
