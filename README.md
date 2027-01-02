@@ -1,6 +1,6 @@
 # El libro de Chilam Balam de Chumayel, en maya y en español
 
-**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 1.9 · Dominio público (CC0)
+**Traducción directa del maya y explicaciones de Ixkik' Kuchuma** · Versión 2.0 · Dominio público (CC0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652820.svg)](https://doi.org/10.5281/zenodo.24652820)
 
@@ -13,7 +13,7 @@
 >
 > — Lenguaje de Zuyúa, versos 3571-3584
 
-El *Chilam Balam de Chumayel* es un cuaderno que los mayas de Yucatán escribieron en su lengua, con letras latinas, durante la Colonia. Tiene crónicas de los itzaes, profecías de los katunes (períodos de veinte años), adivinanzas, rezos, un calendario y la nota de un copista preocupado por sus gallinas.
+El *Chilam Balam de Chumayel* es un cuaderno que los mayas de Yucatán escribieron en su lengua, con letras latinas, durante la Colonia. Tiene crónicas de los itzaes, profecías de los katunes (períodos de veinte años), adivinanzas, rezos, un calendario y la nota de un copista que apunta un huracán, una enfermedad y una sequía.
 
 Este libro lo trae **completo, en maya y en español, verso por verso**: a la izquierda el número de verso, en medio el maya del manuscrito y a la derecha la traducción. Después de cada parte, un recuadro «Ixkik' explica» cuenta lo que hace falta saber para entender. Está pensado para estudiantes de bachillerato, maestros y cualquier persona que llega por primera vez.
 
@@ -25,10 +25,11 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 
 | Archivo | Para qué sirve |
 |---|---|
-| [Chumayel_en_verso_v1.9.pdf](Chumayel_en_verso_v1.9.pdf) | Leer en pantalla (196 páginas, índices con enlaces) |
-| [Chumayel_en_verso_v1.9_blanco_y_negro.pdf](Chumayel_en_verso_v1.9_blanco_y_negro.pdf) | Fotocopiar barato |
-| [Chumayel_en_verso_v1.9_imprenta.pdf](Chumayel_en_verso_v1.9_imprenta.pdf) | Imprimir con buena calidad |
-| [Chumayel_en_verso_v1.9.docx](Chumayel_en_verso_v1.9.docx) | Editar, corregir, hacer su propia edición |
+| [Chumayel_en_verso_v2.0.pdf](Chumayel_en_verso_v2.0.pdf) | Leer en pantalla (196 páginas, índices con enlaces) |
+| [Chumayel_en_verso_v2.0_blanco_y_negro.pdf](Chumayel_en_verso_v2.0_blanco_y_negro.pdf) | Fotocopiar barato |
+| [Chumayel_en_verso_v2.0_imprenta.pdf](Chumayel_en_verso_v2.0_imprenta.pdf) | Imprimir con buena calidad |
+| [Chumayel_en_verso_v2.0.docx](Chumayel_en_verso_v2.0.docx) | Editar, corregir, hacer su propia edición |
+| [Cambios_v2.0_lista_de_versos.md](Cambios_v2.0_lista_de_versos.md) | Lo que cambió de la 1.9 a la 2.0, verso por verso |
 | [Cambios_v1.9_lista_de_versos.md](Cambios_v1.9_lista_de_versos.md) | Lo que cambió de la 1.8 a la 1.9, verso por verso |
 | [Cambios_v1.8_lista_de_versos.md](Cambios_v1.8_lista_de_versos.md) | Lo que cambió de la 1.7 a la 1.8, verso por verso |
 | [Cambios_v1.7_lista_de_versos.md](Cambios_v1.7_lista_de_versos.md) | Lo que cambió de la 1.6 a la 1.7, verso por verso |
@@ -39,15 +40,15 @@ Este libro lo trae **completo, en maya y en español, verso por verso**: a la iz
 ## Para el maestro, en corto
 
 - **Empiece por el cuadernillo**, no por el libro: diez sesiones de cincuenta minutos, cada una con su pasaje, sus páginas y sus preguntas.
-- **Si solo tiene una clase**, use la nota de Juan Josef Hoil (versos 6151-6186): fecha, autor, huracán, enfermedad, remedio y gallinas.
+- **Si solo tiene una clase**, use la nota de Juan Josef Hoil (versos 6151-6186): fecha, autor, huracán, enfermedad, remedio y sequía.
 - **Fotocopie el pasaje, no el libro.** Para eso está el PDF en blanco y negro.
 - **Para buscar un verso**, vaya al último índice del libro (por número de verso) y toque la página.
 
 ## Cómo citarlo
 
-Kuchuma, I. (2026). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 1.9). Zenodo. https://doi.org/10.5281/zenodo.24652820
+Kuchuma, I. (2027). *El libro de Chilam Balam de Chumayel. En maya y en español, verso por verso, en el orden del manuscrito y con los números de verso de Munro S. Edmonson* (Versión 2.0). Zenodo. https://doi.org/10.5281/zenodo.24652820
 
-El DOI general [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva de Zenodo. La 1.9 corrige el español de seis versos; la lista está en `Cambios_v1.9_lista_de_versos.md`. La 1.8 sigue en Zenodo con su propio DOI, [10.5281/zenodo.25768920](https://doi.org/10.5281/zenodo.25768920).
+El DOI general [10.5281/zenodo.24652820](https://doi.org/10.5281/zenodo.24652820) lleva siempre a la versión más nueva de Zenodo. La 2.0 corrige el español de trece versos; la lista está en `Cambios_v2.0_lista_de_versos.md`. La 1.9 sigue en Zenodo con su propio DOI, [10.5281/zenodo.25770267](https://doi.org/10.5281/zenodo.25770267).
 
 ## Correcciones y sugerencias
 
